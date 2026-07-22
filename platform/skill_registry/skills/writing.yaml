@@ -1,0 +1,21 @@
+# Akinakes -- Copyright (c) 2026 Konstantin Khait. Licensed under the MIT License.
+
+skill:
+  name: write_section
+  description: "Generates a text section for a document using an LLM"
+  skill_type: proposal
+  agent_role: writer
+  agent_specialization:
+    - writing
+    - content_generation
+  input_schema:
+    doc_id: string
+    section_name: string
+    context: "string (optional)"
+  output_schema:
+    content: string
+  autonomy: ApproveBeforeExecution
+  side_effects:
+    writes_to_document: false
+    external_api: true
+  audit_level: full

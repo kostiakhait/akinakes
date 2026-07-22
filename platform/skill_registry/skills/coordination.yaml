@@ -1,0 +1,15 @@
+# Akinakes -- Copyright (c) 2026 Konstantin Khait. Licensed under the MIT License.
+
+skill:
+  name: generate_article
+  description: "Orchestrates multi-agent document generation from user-specified sections"
+  skill_type: readOnly
+  agent_role: coordinator
+  agent_specialization:
+    - orchestration
+    - planning
+  autonomy: AutoWithinPolicy
+  side_effects:
+    writes_to_document: false
+    external_api: false
+  audit_level: full

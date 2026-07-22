@@ -1,0 +1,15 @@
+# Akinakes -- Copyright (c) 2026 Konstantin Khait. Licensed under the MIT License.
+
+skill:
+  name: write_sections_batch
+  description: "Generates multiple named document sections in a single batch call"
+  skill_type: proposal
+  agent_role: writer
+  agent_specialization:
+    - writing
+    - content_generation
+  autonomy: ApproveBeforeExecution
+  side_effects:
+    writes_to_document: false
+    external_api: true
+  audit_level: full

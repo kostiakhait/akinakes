@@ -1,0 +1,14 @@
+# Akinakes -- Copyright (c) 2026 Konstantin Khait. Licensed under the MIT License.
+
+skill:
+  name: apply_section
+  description: "Directly applies a section change to a document (execution, requires prior proposal)"
+  skill_type: execution
+  agent_role: writer
+  autonomy: ApproveBeforeExecution
+  allowed_after:
+    - proposal
+  side_effects:
+    writes_to_document: true
+    external_api: false
+  audit_level: full

@@ -1,0 +1,19 @@
+# Akinakes -- Copyright (c) 2026 Konstantin Khait. Licensed under the MIT License.
+
+skill:
+  name: create_experiment_plan
+  description: "Generates an experiment plan (hypothesis + methodology) from an objective using an LLM"
+  skill_type: proposal
+  agent_role: planner
+  agent_specialization: [planning, experiment_design]
+  input_schema:
+    objective: string
+    title: string (optional)
+  output_schema:
+    hypothesis: string
+    methodology: string
+  autonomy: ApproveBeforeExecution
+  side_effects:
+    writes_to_experiment_service: false
+    external_api: true
+  audit_level: full

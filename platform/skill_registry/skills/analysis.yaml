@@ -1,0 +1,19 @@
+# Akinakes -- Copyright (c) 2026 Konstantin Khait. Licensed under the MIT License.
+
+skill:
+  name: analyze_results
+  description: "Analyzes experiment results and proposes a Results section update for a document"
+  skill_type: proposal
+  agent_role: analyst
+  agent_specialization: [analysis, results_interpretation]
+  input_schema:
+    run_id: string
+    doc_id: string
+    section_name: string (optional, default Results)
+  output_schema:
+    content: string
+  autonomy: ApproveBeforeExecution
+  side_effects:
+    writes_to_document: false
+    external_api: true
+  audit_level: full
